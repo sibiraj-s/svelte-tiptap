@@ -1,9 +1,9 @@
-export * from './Editor';
+export * from './Editor.js';
 
-export { default as createEditor } from './createEditor';
-export { default as SvelteRenderer } from './SvelteRenderer';
+export { default as createEditor } from './createEditor.js';
+export { default as SvelteRenderer } from './SvelteRenderer.js';
 
-export { default as SvelteNodeViewRenderer } from './SvelteNodeViewRenderer.svelte';
+export { default as SvelteNodeViewRenderer } from './SvelteNodeViewRenderer.svelte.js';
 export { default as EditorContent } from './EditorContent.svelte';
 export { default as NodeViewWrapper } from './NodeViewWrapper.svelte';
 export { default as NodeViewContent } from './NodeViewContent.svelte';

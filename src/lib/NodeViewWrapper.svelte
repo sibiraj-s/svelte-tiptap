@@ -2,8 +2,8 @@
   import { getContext, onMount, tick } from 'svelte';
   import type { SvelteHTMLElements } from 'svelte/elements';
 
-  import { TIPTAP_NODE_VIEW } from './context';
-  import type { TiptapNodeViewContext } from './types';
+  import { TIPTAP_NODE_VIEW } from './context.js';
+  import type { TiptapNodeViewContext } from './types.js';
 
   type Props = SvelteHTMLElements[T] & {
     as?: T;

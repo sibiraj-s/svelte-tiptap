@@ -2,8 +2,8 @@
   import { onMount } from 'svelte';
   import { FloatingMenuPlugin, type FloatingMenuPluginProps } from '@tiptap/extension-floating-menu';
 
-  import type { ComponentInputProps } from './types';
-  import { invariant } from './utils';
+  import type { ComponentInputProps } from './types.js';
+  import { invariant } from './utils.js';
 
   type Props = ComponentInputProps<FloatingMenuPluginProps>;
 

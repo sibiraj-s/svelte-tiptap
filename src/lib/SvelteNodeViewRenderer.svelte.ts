@@ -4,9 +4,9 @@ import type { Decoration, DecorationSource } from '@tiptap/pm/view';
 import type { Node as ProseMirrorNode } from '@tiptap/pm/model';
 import { type Component, getAllContexts, mount } from 'svelte';
 
-import SvelteRenderer from './SvelteRenderer';
-import { TIPTAP_NODE_VIEW } from './context';
-import { invariant } from './utils';
+import SvelteRenderer from './SvelteRenderer.js';
+import { TIPTAP_NODE_VIEW } from './context.js';
+import { invariant } from './utils.js';
 import { SvelteMap } from 'svelte/reactivity';
 
 interface RendererUpdateProps {

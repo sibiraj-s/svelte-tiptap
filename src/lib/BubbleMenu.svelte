@@ -2,8 +2,8 @@
   import { onMount } from 'svelte';
   import { BubbleMenuPlugin, type BubbleMenuPluginProps } from '@tiptap/extension-bubble-menu';
 
-  import type { ComponentInputProps } from './types';
-  import { invariant } from './utils';
+  import type { ComponentInputProps } from './types.js';
+  import { invariant } from './utils.js';
 
   type Props = ComponentInputProps<BubbleMenuPluginProps>;
 

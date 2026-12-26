@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onDestroy, onMount, tick } from 'svelte';
-  import type { ComponentInputProps } from './types';
+  import type { ComponentInputProps } from './types.js';
 
   type Props = ComponentInputProps<{}>;
 

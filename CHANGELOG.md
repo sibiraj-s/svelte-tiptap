@@ -13,6 +13,18 @@ All notable changes to this project will be documented in this file.
 > - Documentation
 > - Internal
 
+## v3.0.3 (2026-12-26)
+
+#### Bug Fixes
+
+- fix types not resolving under `moduleResolution` `node16`/`nodenext` by adding file extensions to relative imports ([8d61c1a](https://github.com/sibiraj-s/svelte-tiptap/commit/8d61c1a)), closes [#128](https://github.com/sibiraj-s/svelte-tiptap/issues/128)
+
+#### Internal
+
+- use npm staged publishing ([9e86c83](https://github.com/sibiraj-s/svelte-tiptap/commit/9e86c83))
+- remove unused `typescript-transform-extensions` ([8d61c1a](https://github.com/sibiraj-s/svelte-tiptap/commit/8d61c1a))
+- bump dependencies
+
 ## v3.0.2 (2026-10-02)
 
 #### Bug Fixes

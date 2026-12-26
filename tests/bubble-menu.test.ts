@@ -9,7 +9,7 @@ import BubbleMenuHost from './fixtures/BubbleMenuHost.svelte';
 it('should throw error if editor instance is not provided', () => {
   expect(() => {
     render(BubbleMenu);
-  }).toThrow();
+  }).toThrow('Missing editor instance.');
 });
 
 // https://github.com/sibiraj-s/svelte-tiptap/issues/78

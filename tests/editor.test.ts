@@ -13,7 +13,7 @@ it('should render the content correctly', async () => {
   const { getByText } = render(EditorContent, { editor });
 
   await act();
-  expect(getByText('Hello world!'));
+  expect(getByText('Hello world!')).toBeTruthy();
 
   editor.destroy();
 });

@@ -6,5 +6,5 @@ import { FloatingMenu } from '#lib';
 it('should throw error if editor instance is not provided', () => {
   expect(() => {
     render(FloatingMenu);
-  }).toThrow();
+  }).toThrow('Missing editor instance.');
 });

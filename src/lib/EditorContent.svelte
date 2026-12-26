@@ -7,6 +7,12 @@
   const { editor, children, class: className }: Props = $props();
   let element: HTMLElement;
 
+  // `options.element` can also be a `{ mount }` object or a function, only an Element holds the editor nodes
+  const getMountedElement = (): Element | null => {
+    const target = editor?.options.element;
+    return target instanceof Element ? target : null;
+  };
+
   const init = async () => {
     await tick();
     if (!element) {
@@ -22,7 +28,7 @@
     }
 
     // eslint-disable-next-line svelte/no-dom-manipulating
-    element.append(...Array.from(editor.options.element?.childNodes || []));
+    element.append(...Array.from(getMountedElement()?.childNodes || []));
     editor.setOptions({ element });
 
     editor.contentElement = element;
@@ -37,12 +43,13 @@
 
     editor.contentElement = null;
 
-    if (!editor.options.element?.firstChild) {
+    const mountedElement = getMountedElement();
+    if (!mountedElement?.firstChild) {
       return;
     }
 
     const newElement = document.createElement('div');
-    newElement.append(...Array.from(editor.options.element?.childNodes || []));
+    newElement.append(...Array.from(mountedElement.childNodes));
 
     editor.setOptions({
       element: newElement,
